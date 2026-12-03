@@ -1,0 +1,23 @@
+# Qt Creator 用户配置（含本机绝对路径）
+*.pro.user
+*.pro.user.*
+*.qmake.stash
+.qmake.cache
+
+# 构建产物
+build/
+build-*/
+debug/
+release/
+Makefile
+Makefile.*
+*.o
+*.obj
+*.exe
+
+# 数据库文件（程序首次运行自动生成，不上传二进制）
+*.db
+*.sqlite
+
+# IDE 配置
+.qtcreator/
